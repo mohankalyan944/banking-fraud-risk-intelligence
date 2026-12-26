@@ -1,0 +1,7 @@
+transaction_ref,transaction_time,amount,currency,merchant_category,channel,customer_token
+TX-1001,2026-01-01T10:15:00Z,45.20,USD,grocery,pos,CUST-A001
+TX-1002,2026-01-01T11:30:00Z,12500.00,USD,crypto,internet,CUST-A002
+TX-1003,2026-01-02T08:05:00Z,89.99,EUR,travel,card_not_present,CUST-A003
+TX-1004,2026-01-02T22:45:00Z,320.00,USD,gambling,internet,CUST-A004
+TX-1005,2026-01-03T14:20:00Z,18.50,GBP,retail,pos,CUST-A005
+TX-1006,2026-01-03T14:20:00Z,-5.00,USD,retail,pos,CUST-A006
